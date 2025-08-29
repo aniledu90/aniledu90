@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi there, I'm Anil Nair! 👋
 
-<!--
-**aniledu90/aniledu90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on: Rehabilitation Ecosystem for a startup that I own.
+- 🌱 I'm currently learning: React, ML, and AI, and how to particularly apply AI in my company use case.
+- 👯 I'm looking to collaborate on: Backend Projects.
+- 💬 Ask me about: C#, Java, Mobile Development, Backedn Development
+- 📫 How to reach me: anilcoll90@gmail.com
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: Love learning new Technology if time permits.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+- **Languages:** C#, Python, Java, Kotlin
+- **Frameworks/Libraries:** DropWizard, ASP .NET
+- **Tools/Platforms:** Git, Docker, VS Code, Visual Studio Community Edition 2022
+
+### Recent Projects
+
+- **Rehabilitation Ecosystem:** An ecosystem developed so that a user who has lost his hand is rehabilitated back into society through a series of Rehabilitation exercises
+
+### Connect with Me
+
+- [[LinkedIn Profile Link]](https://www.linkedin.com/in/anilnair90/)
